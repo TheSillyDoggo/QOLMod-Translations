@@ -198,6 +198,9 @@
             "practice-label": "Practice Only",
             "notify-label": "Notify",
             "per-level-error": "You must be in a level to edit per-level configs",
+            "disabled-tab": "Disabled",
+            "global-tab": "Global",
+            "perlevel-tab": "Per-Level",
             "info-alert": {
                 "title": "Auto Range help",
                 "text": "Ranges allow you to have a module <cg>auto-activate</c> or <cr>deactivate</c> when your percentage is in a specified range.\nEnable will turn the module <cg>on</c> when in the range.\nDisable will turn the module <cr>off</c> when in the range."
@@ -423,6 +426,7 @@
             "noclip/player2/max-deaths": "Max Deaths:",
             "show-hitboxes-on-death/death-object-only": "Death Object Only",
             "show-hitboxes-on-death/trail": "Hitbox Trail",
+            "show-hitboxes-on-death/noclip-objects": "Noclip Objects",
             "gradient-bg/rotation": "Direction:",
             "search-on-keypress": "Search on Keypress",
             "disable-shortcuts": "Disable Shortcuts",
@@ -555,6 +559,7 @@
             "show-hitboxes/hazard-colour": "",
             "show-hitboxes/solid-colour": "",
             "show-hitboxes-on-death": "Shows object hitboxes on death",
+            "show-hitboxes-on-death/noclip-objects": "Shows the hitboxes for objects when you die to them with noclip on",
             "no-particles-adv": "Disable specific particles in the game",
             "no-particles-adv/dash-orb-particles": "Disables particles when using a dash orb",
             "no-particles-adv/coin-particles": "Disables particles on collectible objects such as coins",
