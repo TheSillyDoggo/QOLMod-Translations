@@ -94,17 +94,20 @@
             "language-contributors-button": "Ver traductores",
             "cancel-button": "Cancelar",
             "confirm-button": "Confirmar",
-            "notification-mod-enabled": "Se ha activado la opción %s",
-            "notification-mod-disabled": "Se ha desactivado la opción %s",
-            "notification-button-pressed": "Se ha activado la opción %s",
+            "notification-mod-enabled": "La opción %s ha sido activada",
+            "notification-mod-disabled": "La opción %s ha sido desactivada",
+            "notification-button-pressed": "La opción %s ha sido activada",
+            "notification-entered-range-enable": "La opción {mod} ha sido activada ({percent}%)",
+            "notification-entered-range-disable": "La opción {mod} ha sido desactivada ({percent}%)",
             "notification-speedhack-set": "Velocidad establecida a %s",
             "notification-test": "Tres tristes tigres comen trigo en un trigal :3",
             "title-error": "Error",
             "themes-edit-image-button": "Editar imagen",
             "language-missing-unfinished": "¿No está tu idioma o está incompleto?",
             "language-contribute-button": "¡Quiero apoyar!",
-            "language-options-title": "Ajustes",
-            "crash-confirmation": "¿Estás <cc>seguro</c> de que quieres <cr>FORZAR EL CIERRE</c> del juego?\nAl hacerlo, <cr>NO</c> se guardarán tus datos."
+            "language-options-title": "Ajustes de las traducciones",
+            "crash-confirmation": "¿Estás <cc>seguro</c> de que deseas <cr>FORZAR EL CIERRE</c> del juego?\nAl hacerlo, <cr>NO</c> se guardarán tus datos.",
+            "anticheat-api-disabled": "La opción <cc>{mod}</c> ha <cr>impedido</c> que se activen los trucos"
         },
         "colour-setup": {
             "title": "Selecciona un color",
@@ -141,7 +144,7 @@
             "title": "Créditos de traducción",
             "warning": {
                 "title": "Aviso",
-                "text": "Los traductores <cr>NO</c> son desarrolladores de <co>QOLMod</c>, por lo tanto, ellos <cr>no pueden</c> agregar cosas nuevas ni solucionar errores.\nPor favor, <cr>NO</c> le escribas a los traductores para que solucionen errores."
+                "text": "Los traductores <cr>NO</c> son desarrolladores de <co>QOLMod</c>, por lo tanto, ellos <cr>no pueden</c> agregar cosas nuevas ni solucionar errores.\nPor favor, <cr>NO</c> le escriba a los traductores para que solucionen errores."
             }
         },
         "speedhack": {
@@ -212,7 +215,7 @@
             "wrong-type-confirmation": "Nivel no compatible tipo <cc>%s</c>"
         },
         "clone-level": {
-            "success": "¡Nivel duplicado <cg>exitosamente</c>!"
+            "success": "¡El nivel se ha duplicado <cg>exitosamente</c>!"
         },
 	"options-ui": {
             "seperate-alert": {
@@ -238,14 +241,18 @@
             "profiles-title": "Perfiles para los efectos de los íconos"
         },
 	"edit-layout": {
-            "title": "Editar diseño"
+            "title": "Mover controles"
         },
     "edit-range-ui": {
             "title": "Configurar rangos",
             "add-button": "Agregar",
+            "enabled-label": "Activado",
+            "practice-label": "Solo en práctica",
+            "notify-label": "Avisar",
+            "per-level-error": "Debes estar dentro de un nivel para editar los ajustes específicos para cada nivel",
             "info-alert": {
                 "title": "Guía para usar los rangos automáticos",
-                "text": "Los rangos permiten que un módulo se <cg>active</c> o <cr>desactive</c> automáticamente cuando el porcentaje se encuentre dentro de un rango especificado.\nLa opción \"Activar\" hará que el módulo se <cg>active</c> al estar dentro del rango.\nLa opción \"Desactivar\" hará que el módulo se <cr>desactive</c> al estar dentro del rango."
+                "text": "Los rangos permiten que una opción se <cg>active</c> o <cr>desactive</c> automáticamente cuando el porcentaje se encuentre dentro de un rango especificado.\nLa opción \"Activar\" hará que el módulo se <cg>active</c> al estar dentro del rango.\nLa opción \"Desactivar\" hará que el módulo se <cr>desactive</c> al estar dentro del rango."
             }
         },
         "enums": {
@@ -365,9 +372,11 @@
             "stop-triggers-on-death": "Detener triggers al morir",
             "startpos-switcher": "Navegar entre Startpos",
             "startpos-switcher/use-percentage": "Usar porcentaje",
-            "startpos-switcher/hide-ui": "Ocultar IU",
+            "startpos-switcher/hide-ui": "Ocultar interfaz",
             "startpos-switcher/next-bind": "Siguiente:",
             "startpos-switcher/prev-bind": "Anterior:",
+            "startpos-switcher/show-name": "Mostrar su nombre",
+            "startpos-switcher/opacity": "Opacidad:",
             "smart-startpos": "Startpos preciso",
             "custom-respawn-time": "Tiempo de reaparición per.",
             "instant-restart/practice": "Modo práctica",
@@ -503,12 +512,12 @@
             "custom-obj-limit": "Quitar límite de objetos per.",
             "show-touches/scale": "Tamaño",
             "shortcut/open-graphics-settings": "Abrir ajustes gráficos",
-            "hide-editor-ui": "Ocultar la IU del editor",
+            "hide-editor-ui": "Ocultar la interfaz del editor",
             "fast-end-screen": "Acelerar pantalla final",
             "show-touches/use-trail": "Mostrar trazo",
             "show-touches/show-duration": "Mostrar duración",
             "hitbox-trail/no-limit": "Quitar límite",
-            "safe-mode/disable-cheats-ui": "Desactivar trampas en la IU",
+            "safe-mode/disable-cheats-ui": "Desactivar trampas en la interfaz",
             "no-circles-adv/orb-touch": "Al tocar una orbe",
             "no-circles-adv/orb-click": "Al hacer clic en una orbe",
             "no-circles-adv/pad-touch": "Al tocar un pad",
@@ -519,7 +528,7 @@
             "fast-chests": "Acelerar cofres",
             "reset-percentage-on-save": "Restablecer porcentaje al guardar",
             "autoclicker": "Autocliqueador",
-            "popup-ui-scale": "Tamaño de la IU:",
+            "popup-ui-scale": "Tamaño de la interfaz:",
             "autoclicker/player1": "Jugador 1",
             "autoclicker/player2": "Jugador 2",
             "autoclicker/player1/interval": "Intervalo",
@@ -565,7 +574,8 @@
             "show-trajectory/player2/hitbox-trail": "Trazar colisiones",
             "menu-snow": "Ambiente nevado",
             "show-hitboxes/circle-player-hitbox": "Colisión circular",
-	        "startpos-switcher/layout": "Mover controles"
+	        "startpos-switcher/layout": "Mover controles",
+            "best-in-percentage/hide-from-startpos": "Hides from startpos"
         },
         "descriptions": {
             "internal/open-menu": "",
@@ -648,9 +658,10 @@
             "stop-triggers-on-death": "Detiene los triggers cada vez que mueras",
             "startpos-switcher": "Te permite cambiar entre los Startpos del nivel cuando quieras",
             "startpos-switcher/use-percentage": "Muestra el porcentaje en el que se encuentra cada Startpos",
-            "startpos-switcher/hide-ui": "Oculta la IU (Interfaz de Usuario) y desactiva su interacción",
+            "startpos-switcher/hide-ui": "Oculta la interfaz y desactiva su interacción",
             "startpos-switcher/next-bind": "",
             "startpos-switcher/prev-bind": "",
+            "startpos-switcher/show-name": "Muestra el nombre de un startpos en la interfaz de navegación entre startpos",
             "smart-startpos": "Cambia automáticamente los ajustes de un Startpos para configurar correctamente el vehículo, la velocidad, la gravedad, etc., del mismo",
             "custom-respawn-time": "Cambia el tiempo que tardas en reaparecer",
             "instant-restart/practice": "",
@@ -776,7 +787,7 @@
             "shortcut/clone-level": "Duplica un nivel en tus niveles locales",
             "custom-obj-limit": "Elimina el límite de objetos personalizados que\npuedes tener dentro del apartado de objetos personalizados del editor",
             "shortcut/open-graphics-settings": "Abre la ventana de ajustes gráficos, que se suele utilizar para habilitar la opción Show FPS en celulares",
-            "hide-editor-ui": "Oculta la Interfaz de Usuario dentro del editor.\n¡Debió ser una sorpresa gigante!",
+            "hide-editor-ui": "Oculta la interfaz dentro del editor.\n¡Debió ser una sorpresa gigante!",
             "fast-end-screen": "Muestra la pantalla final ni bien terminas un nivel",
             "show-touches/use-trail": "Muestra un trazo detrás del círculo al tocarlo",
             "show-touches/show-duration": "Muestra la duración de un toque",
@@ -827,7 +838,8 @@
             "show-trajectory/player2/hitbox-trail": "Muestra el trazo de la colisión de la trayectoria del jugador",
             "menu-snow": "Agrega nieve a la pantalla principal",
             "show-hitboxes/circle-player-hitbox": "Muestra la caja de colisión circular en el jugador, raramente usada la verdad",
-	    	"startpos-switcher/layout": "Te permite cambiar la posición de los botones para navegar entre los startpos"
+	    	"startpos-switcher/layout": "Te permite cambiar la posición de los botones para navegar entre los startpos",
+            "best-in-percentage/hide-from-startpos": "Oculta el porcentaje al jugar desde un startpos"
         }
     }
 }
