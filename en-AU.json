@@ -328,6 +328,7 @@
             "startpos-switcher/prev-bind": "Prev:",
             "startpos-switcher/show-name": "Show Name",
             "startpos-switcher/opacity": "Opacity:",
+            "startpos-switcher/show-keybinds": "Edit Keybinds",
             "smart-startpos": "Smart Startpos",
             "custom-respawn-time": "Custom Respawn Time",
             "instant-restart/practice": "Practice",
@@ -792,7 +793,8 @@
             "menu-snow": "Adds snow to the title screen",
             "show-hitboxes/circle-player-hitbox": "Shows the rarely used circle hitbox on the player",
             "startpos-switcher/layout": "Move the position of the startpos switcher UI",
-            "best-in-percentage/hide-from-startpos": "Hides the percentage when playing from a startpos"
+            "best-in-percentage/hide-from-startpos": "Hides the percentage when playing from a startpos",
+            "startpos-switcher/show-keybinds": "Opens the vanilla Geometry Dash keybinds popup"
         }
     }
 }
